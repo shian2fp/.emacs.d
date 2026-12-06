@@ -9,7 +9,9 @@
         "sbcl --noinform --no-sysinit --no-userinit"))
 
 (with-eval-after-load 'slime
-  (require 'inf-lisp))
+  (require 'inf-lisp)
+  (add-to-list 'slime-contribs 'slime-asdf)
+  (add-to-list 'slime-contribs 'slime-xref-browser))
 
 ;;; Local Variables:
 ;;; mode: emacs-lisp
